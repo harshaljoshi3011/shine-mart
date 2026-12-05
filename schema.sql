@@ -1,4 +1,4 @@
--- Shine Mart Neon PostgreSQL Schema
+-- Harshal Mart Neon PostgreSQL Schema
 -- Note: The backend API (/api/index.js) also auto-creates and seeds these tables on first run!
 
 CREATE TABLE IF NOT EXISTS products (

@@ -1,9 +1,9 @@
-# Shine Mart — Smart POS & Inventory (Neon PostgreSQL + Vercel)
+# Harshal Mart — Smart POS & Inventory (Neon PostgreSQL + Vercel)
 
 Upgraded full-stack retail billing, inventory, and sales management system powered by **Neon Serverless PostgreSQL** and ready for **Vercel** deployment.
 
 ## Key Upgrades
-- **Modern POS UI/UX:** Clean bento-grid layout, sticky dark-slate checkout drawer, real-time Neon DB connection indicator pill, responsive product cards, and `CREATED BY HARSHAL JOSHI` badge anchored in the bottom-right corner.
+- **Modern POS UI/UX:** Clean bento-grid layout, sticky dark-slate checkout drawer, real-time Neon DB connection indicator pill, and responsive product cards.
 - **Neon PostgreSQL Integration (`/api/index.js`):**
   - Auto-creates `products`, `sales`, and `store_settings` tables on first request and seeds 35 initial grocery products.
   - Real-time stock deduction when a bill is completed, live price/quantity inline updates, image upload persistence, and cloud-synced admin credentials/offers.

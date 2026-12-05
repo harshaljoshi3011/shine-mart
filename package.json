@@ -1,7 +1,7 @@
 {
   "name": "shine-mart-pos",
   "version": "2.0.0",
-  "description": "Shine Mart Grocery Billing, Inventory & POS System with Neon PostgreSQL",
+  "description": "Harshal Mart Grocery Billing, Inventory & POS System with Neon PostgreSQL",
   "main": "api/index.js",
   "scripts": {
     "dev": "vercel dev",

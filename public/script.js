@@ -620,7 +620,7 @@
     if (neonConnected) {
       apiCall("settings", "POST", { key: "upiId", value: id }).catch(function () {});
     }
-    var link = "upi://pay?pa=" + id + "&pn=" + encodeURIComponent("Shine Mart") + "&am=" + payTotal.toFixed(2) + "&cu=INR&tn=" + encodeURIComponent("Bill " + S.nextBill);
+    var link = "upi://pay?pa=" + id + "&pn=" + encodeURIComponent("Harshal Mart") + "&am=" + payTotal.toFixed(2) + "&cu=INR&tn=" + encodeURIComponent("Bill " + S.nextBill);
     if (window.QRCode) {
       new QRCode(box, { text: link, width: 190, height: 190, correctLevel: QRCode.CorrectLevel.M });
       $("payOk").disabled = false;
@@ -663,7 +663,7 @@
   var lastSale = null, DEF_OFFER = "Show this receipt on your next visit for 5% off!";
   function thanksMsg(s) {
     var n = s.cust && s.cust.name ? s.cust.name : "Valued Customer";
-    return "Hi " + n + ", thank you for shopping at Shine Mart! Invoice #" + s.no + ", Amount: " + inr(s.tot) + " (" + s.pay + "). " + (S.offer || DEF_OFFER);
+    return "Hi " + n + ", thank you for shopping at Harshal Mart! Invoice #" + s.no + ", Amount: " + inr(s.tot) + " (" + s.pay + "). " + (S.offer || DEF_OFFER);
   }
   function openLink(u) {
     var a = document.createElement("a"); a.href = u; a.target = "_blank"; a.rel = "noopener";
@@ -671,7 +671,7 @@
   }
   $("sWa").onclick = function () { openLink("https://wa.me/91" + lastSale.cust.phone + "?text=" + encodeURIComponent(thanksMsg(lastSale))); };
   $("sSms").onclick = function () { openLink("sms:+91" + lastSale.cust.phone + "?body=" + encodeURIComponent(thanksMsg(lastSale))); };
-  $("sMail").onclick = function () { openLink("mailto:" + lastSale.cust.email + "?subject=" + encodeURIComponent("Shine Mart Receipt #" + lastSale.no) + "&body=" + encodeURIComponent(thanksMsg(lastSale))); };
+  $("sMail").onclick = function () { openLink("mailto:" + lastSale.cust.email + "?subject=" + encodeURIComponent("Harshal Mart Receipt #" + lastSale.no) + "&body=" + encodeURIComponent(thanksMsg(lastSale))); };
   $("offerIn").value = S.offer || DEF_OFFER;
   $("offerSave").onclick = async function () {
     S.offer = $("offerIn").value.trim();
@@ -747,7 +747,7 @@ function icon(p){if(p.img)return'<img src="'+p.img+'" alt="">';var d=drawn(p);if
   function showReceipt(s) {
     var d = new Date(s.time).toLocaleString("en-IN", { dateStyle: "medium", timeStyle: "short" });
     $("rcptBody").innerHTML =
-      '<div style="display:block;text-align:center"><h2 style="margin:0">Shine Mart</h2><small>Invoice #' + s.no + ' · ' + d + '</small></div>' +
+      '<div style="display:block;text-align:center"><h2 style="margin:0">Harshal Mart</h2><small>Invoice #' + s.no + ' · ' + d + '</small></div>' +
       (s.cust ? '<div style="display:block;margin-top:8px"><small>Customer: <b>' + esc(s.cust.name) + '</b><br>Mobile: ' + esc(s.cust.phone) + (s.cust.email ? '<br>Email: ' + esc(s.cust.email) : '') + '</small></div>' : '') +
       '<hr class="rl">' +
       s.items.map(function (i) {
@@ -759,7 +759,7 @@ function icon(p){if(p.img)return'<img src="'+p.img+'" alt="">';var d=drawn(p);if
       '<div><span>GST</span><span class="mono">' + inr(s.gst) + '</span></div>' +
       '<div style="font-size:16px;margin-top:4px"><b>Grand Total</b><b class="mono">' + inr(s.tot) + '</b></div>' +
       '<div><span>Payment Mode</span><span>' + esc(s.pay) + '</span></div>' +
-      '<p style="text-align:center;margin:12px 0 0;font-size:12px">Thank you for shopping at Shine Mart!<br><small>CREATED BY HARSHAL JOSHI</small></p>';
+      '<p style="text-align:center;margin:12px 0 0;font-size:12px">Thank you for shopping at Harshal Mart!</p>';
     lastSale = s;
     $("msgPrev").textContent = thanksMsg(s);
     $("sMail").disabled = !(s.cust && s.cust.email);
